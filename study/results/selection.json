@@ -1,0 +1,10 @@
+{
+  "policy": "mlp-multi",
+  "parameters": {
+    "forest": 1,
+    "hist": 31,
+    "mlp": 70
+  },
+  "model_sha": "8cfef316c1072d3905ffd8824611d4037cee5d0e4a4c7c62ca328f3caa8dda9a",
+  "criterion": "Minimum validation bytes after verification at 0.95, then attempts, then name"
+}

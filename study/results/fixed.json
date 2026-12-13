@@ -1,0 +1,56 @@
+{
+  "0.9": {
+    "multi": [
+      "AVIF",
+      60
+    ],
+    "JPEG": [
+      "JPEG",
+      70
+    ],
+    "AVIF": [
+      "AVIF",
+      60
+    ],
+    "WEBP": [
+      "WEBP",
+      50
+    ]
+  },
+  "0.95": {
+    "multi": [
+      "AVIF",
+      70
+    ],
+    "JPEG": [
+      "JPEG",
+      90
+    ],
+    "AVIF": [
+      "AVIF",
+      70
+    ],
+    "WEBP": [
+      "WEBP",
+      80
+    ]
+  },
+  "0.98": {
+    "multi": [
+      "AVIF",
+      80
+    ],
+    "JPEG": [
+      "JPEG",
+      95
+    ],
+    "AVIF": [
+      "AVIF",
+      80
+    ],
+    "WEBP": [
+      "WEBP",
+      95
+    ]
+  }
+}
